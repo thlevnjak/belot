@@ -22,3 +22,32 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Vite / tooling caches
+.eslintcache
+.parcel-cache/
+.turbo/
+.coverage/
+coverage/
+
+# PWA build by workbox (already inside dist, but just in case)
+sw.js
+workbox-*.js
+
+# Local backups/exports (your app)
+belot_backup_*.json
+
+# OS junk (Windows/macOS)
+Thumbs.db
+.DS_Store
+
+# Deploy provider folders (only if you try these)
+.vercel/
+.netlify/
+firebase.json
+.firebaserc
